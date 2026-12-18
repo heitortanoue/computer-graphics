@@ -1,38 +1,38 @@
-# Projeto de Computação Gráfica - SCC0650
+# Computer Graphics Project - SCC0650
 
-Este repositório contém o código-fonte e recursos relacionados ao projeto da disciplina de Computação Gráfica (SCC0650).
+This repository contains the source code and resources related to the Computer Graphics course (SCC0650) project.
 
-## Descrição do Projeto
+## Project Description
 
-O projeto da disciplina de Computação Gráfica é uma parte importante do curso que permite aplicar conceitos e técnicas de gráficos computacionais para criar aplicações visuais interativas.
+The Computer Graphics course project applies computer graphics concepts and techniques to build interactive visual applications.
 
-## Requisitos
+## Requirements
 
-- Bibliotecas necessárias: GL/glew e GL/glfw
+- Required libraries: `GL/glew` and `GL/glfw`
 
-## Instruções de Uso
+## Usage Instructions
 
-Para compilar e executar o projeto, siga as etapas abaixo:
+To build and run the project, follow the steps below:
 
-1. Certifique-se de que as bibliotecas `-lglfw -lGL -lGLEW -lm` estejam instaladas no seu sistema.
+1. Make sure the `-lglfw -lGL -lGLEW -lm` libraries are installed on your system.
 
-2. Utilize o seguinte comando para compilar o projeto:
+2. Use the following command to build the project:
 
 ```bash
 make all
 ```
 
-3. Após a compilação bem-sucedida, execute o projeto com o seguinte comando:
+3. After a successful build, run the project with the following command:
 
 ```bash
 make run
 ```
 
-## Autores
+## Authors
 
 - Heitor Tanoue de Mello
 - Beatriz Cardoso de Oliveira
 
-## Licença
+## License
 
-Este projeto é licenciado sob a Licença MIT.
+This project is licensed under the MIT License.
